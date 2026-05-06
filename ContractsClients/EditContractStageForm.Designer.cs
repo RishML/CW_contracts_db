@@ -1,0 +1,111 @@
+namespace ContractsClients
+{
+    partial class EditContractStageForm
+    {
+        private System.ComponentModel.IContainer components = null;
+        protected override void Dispose(bool disposing) { if (disposing && (components != null)) { components.Dispose(); } base.Dispose(disposing); }
+        private void InitializeComponent()
+        {
+            tableLayoutPanel1 = new TableLayoutPanel();
+            lblStageNumber = new Label();
+            numStageNumber = new NumericUpDown();
+            lblPlannedDate = new Label();
+            dtpPlannedDate = new DateTimePicker();
+            chkActualDate = new CheckBox();
+            dtpActualDate = new DateTimePicker();
+            lblStage = new Label();
+            cmbStage = new ComboBox();
+            lblAmount = new Label();
+            numAmount = new NumericUpDown();
+            lblAdvanceAmount = new Label();
+            numAdvanceAmount = new NumericUpDown();
+            lblTopic = new Label();
+            txtTopic = new TextBox();
+            lblNotes = new Label();
+            txtNotes = new TextBox();
+            pnlButtons = new FlowLayoutPanel();
+            btnSave = new Button();
+            btnCancel = new Button();
+            tableLayoutPanel1.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)numStageNumber).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)numAmount).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)numAdvanceAmount).BeginInit();
+            pnlButtons.SuspendLayout();
+            SuspendLayout();
+            tableLayoutPanel1.ColumnCount = 2;
+            tableLayoutPanel1.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute, 180F));
+            tableLayoutPanel1.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 100F));
+            tableLayoutPanel1.Controls.Add(lblStageNumber, 0, 0);
+            tableLayoutPanel1.Controls.Add(numStageNumber, 1, 0);
+            tableLayoutPanel1.Controls.Add(lblPlannedDate, 0, 1);
+            tableLayoutPanel1.Controls.Add(dtpPlannedDate, 1, 1);
+            tableLayoutPanel1.Controls.Add(chkActualDate, 0, 2);
+            tableLayoutPanel1.Controls.Add(dtpActualDate, 1, 2);
+            tableLayoutPanel1.Controls.Add(lblStage, 0, 3);
+            tableLayoutPanel1.Controls.Add(cmbStage, 1, 3);
+            tableLayoutPanel1.Controls.Add(lblAmount, 0, 4);
+            tableLayoutPanel1.Controls.Add(numAmount, 1, 4);
+            tableLayoutPanel1.Controls.Add(lblAdvanceAmount, 0, 5);
+            tableLayoutPanel1.Controls.Add(numAdvanceAmount, 1, 5);
+            tableLayoutPanel1.Controls.Add(lblTopic, 0, 6);
+            tableLayoutPanel1.Controls.Add(txtTopic, 1, 6);
+            tableLayoutPanel1.Controls.Add(lblNotes, 0, 7);
+            tableLayoutPanel1.Controls.Add(txtNotes, 1, 7);
+            tableLayoutPanel1.Controls.Add(pnlButtons, 1, 8);
+            tableLayoutPanel1.Dock = DockStyle.Fill;
+            tableLayoutPanel1.Padding = new Padding(16);
+            tableLayoutPanel1.RowCount = 9;
+            tableLayoutPanel1.RowStyles.Add(new RowStyle(SizeType.Absolute, 42F));
+            tableLayoutPanel1.RowStyles.Add(new RowStyle(SizeType.Absolute, 42F));
+            tableLayoutPanel1.RowStyles.Add(new RowStyle(SizeType.Absolute, 42F));
+            tableLayoutPanel1.RowStyles.Add(new RowStyle(SizeType.Absolute, 42F));
+            tableLayoutPanel1.RowStyles.Add(new RowStyle(SizeType.Absolute, 42F));
+            tableLayoutPanel1.RowStyles.Add(new RowStyle(SizeType.Absolute, 42F));
+            tableLayoutPanel1.RowStyles.Add(new RowStyle(SizeType.Absolute, 60F));
+            tableLayoutPanel1.RowStyles.Add(new RowStyle(SizeType.Absolute, 90F));
+            tableLayoutPanel1.RowStyles.Add(new RowStyle(SizeType.Absolute, 52F));
+            lblStageNumber.Anchor = AnchorStyles.Left; lblStageNumber.AutoSize = true; lblStageNumber.Text = "Номер этапа";
+            numStageNumber.Location = new Point(199, 19); numStageNumber.Minimum = 1; numStageNumber.Maximum = 1000; numStageNumber.Value = 1; numStageNumber.Size = new Size(120, 27);
+            lblPlannedDate.Anchor = AnchorStyles.Left; lblPlannedDate.AutoSize = true; lblPlannedDate.Text = "Плановая дата";
+            dtpPlannedDate.Format = DateTimePickerFormat.Short; dtpPlannedDate.Location = new Point(199, 61); dtpPlannedDate.Size = new Size(170, 27);
+            chkActualDate.Anchor = AnchorStyles.Left; chkActualDate.AutoSize = true; chkActualDate.Text = "Фактическая дата"; chkActualDate.CheckedChanged += chkActualDate_CheckedChanged;
+            dtpActualDate.Format = DateTimePickerFormat.Short; dtpActualDate.Location = new Point(199, 103); dtpActualDate.Size = new Size(170, 27);
+            lblStage.Anchor = AnchorStyles.Left; lblStage.AutoSize = true; lblStage.Text = "Стадия";
+            cmbStage.DropDownStyle = ComboBoxStyle.DropDownList; cmbStage.Location = new Point(199, 145); cmbStage.Size = new Size(260, 28);
+            lblAmount.Anchor = AnchorStyles.Left; lblAmount.AutoSize = true; lblAmount.Text = "Сумма этапа";
+            numAmount.DecimalPlaces = 2; numAmount.Location = new Point(199, 187); numAmount.Maximum = new decimal(new int[] { 1000000000, 0, 0, 0 }); numAmount.Size = new Size(170, 27); numAmount.ThousandsSeparator = true;
+            lblAdvanceAmount.Anchor = AnchorStyles.Left; lblAdvanceAmount.AutoSize = true; lblAdvanceAmount.Text = "Аванс";
+            numAdvanceAmount.DecimalPlaces = 2; numAdvanceAmount.Location = new Point(199, 229); numAdvanceAmount.Maximum = new decimal(new int[] { 1000000000, 0, 0, 0 }); numAdvanceAmount.Size = new Size(170, 27); numAdvanceAmount.ThousandsSeparator = true;
+            lblTopic.Anchor = AnchorStyles.Left; lblTopic.AutoSize = true; lblTopic.Text = "Тема этапа";
+            txtTopic.Location = new Point(199, 271); txtTopic.Multiline = true; txtTopic.Size = new Size(433, 48);
+            lblNotes.Anchor = AnchorStyles.Left; lblNotes.AutoSize = true; lblNotes.Text = "Примечание";
+            txtNotes.Location = new Point(199, 331); txtNotes.Multiline = true; txtNotes.Size = new Size(433, 78);
+            pnlButtons.Anchor = AnchorStyles.Right; pnlButtons.AutoSize = true; pnlButtons.Controls.Add(btnSave); pnlButtons.Controls.Add(btnCancel);
+            btnSave.Size = new Size(92, 31); btnSave.Text = "Сохранить"; btnSave.Click += btnSave_Click;
+            btnCancel.DialogResult = DialogResult.Cancel; btnCancel.Size = new Size(92, 31); btnCancel.Text = "Отмена";
+            AcceptButton = btnSave; CancelButton = btnCancel;
+            ClientSize = new Size(654, 500); Controls.Add(tableLayoutPanel1); MinimumSize = new Size(672, 547); Name = "EditContractStageForm"; Text = "Редактирование этапа";
+            tableLayoutPanel1.ResumeLayout(false); tableLayoutPanel1.PerformLayout(); ((System.ComponentModel.ISupportInitialize)numStageNumber).EndInit(); ((System.ComponentModel.ISupportInitialize)numAmount).EndInit(); ((System.ComponentModel.ISupportInitialize)numAdvanceAmount).EndInit(); pnlButtons.ResumeLayout(false); ResumeLayout(false);
+        }
+        private TableLayoutPanel tableLayoutPanel1;
+        private Label lblStageNumber;
+        private NumericUpDown numStageNumber;
+        private Label lblPlannedDate;
+        private DateTimePicker dtpPlannedDate;
+        private CheckBox chkActualDate;
+        private DateTimePicker dtpActualDate;
+        private Label lblStage;
+        private ComboBox cmbStage;
+        private Label lblAmount;
+        private NumericUpDown numAmount;
+        private Label lblAdvanceAmount;
+        private NumericUpDown numAdvanceAmount;
+        private Label lblTopic;
+        private TextBox txtTopic;
+        private Label lblNotes;
+        private TextBox txtNotes;
+        private FlowLayoutPanel pnlButtons;
+        private Button btnSave;
+        private Button btnCancel;
+    }
+}
